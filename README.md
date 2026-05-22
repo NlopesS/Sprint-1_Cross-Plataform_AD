@@ -2,6 +2,7 @@
 Solução Mobile de Gestão Preditiva e Monitoramento de Vegetação
 
 👥 Integrantes
+
 João Victor Alves de Abreu
 
 Rodrigo Kenshin Viana Matayoshi
